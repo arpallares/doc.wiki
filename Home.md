@@ -1,3 +1,3 @@
 Welcome to the doc wiki!
 
-[Objective](Objetivo)
+[Objetivo](Objective)
